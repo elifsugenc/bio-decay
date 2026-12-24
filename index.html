@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio-Decay</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header>
+    <h1>Bio-Decay</h1>
+    <p id="soru"></p>
+    <button id="nasilDugme" type="button" aria-expanded="false"></button>
+  </header>
+
+  <main id="sahne">
+    <canvas id="arka"></canvas>
+    <canvas id="parcalar"></canvas>
+    <canvas id="on" tabindex="0" role="application"></canvas>
+    <section id="kart" hidden></section>
+    <section id="not" hidden></section>
+  </main>
+
+  <footer>
+    <div id="zaman">
+      <button id="atolyeDugme" type="button"></button>
+      <p id="tarih" aria-live="off"></p>
+    </div>
+    <div id="havalar" role="group"></div>
+    <div id="yaslar"></div>
+    <p id="ipucu" aria-live="polite"></p>
+  </footer>
+
+  <section id="atolye" role="dialog" aria-modal="true" aria-labelledby="durakAd" hidden>
+    <ol id="duraklar"></ol>
+    <button id="yukari" type="button"></button>
+    <div id="mekan"><canvas id="mekanCizim" role="img"></canvas><span id="sen"></span></div>
+    <div id="tezgah"></div>
+  </section>
+
+  <script src="veri.js"></script>
+  <script src="doku.js"></script>
+  <script src="siluet.js"></script>
+  <script src="hava.js"></script>
+  <script src="malzeme.js"></script>
+  <script src="film.js"></script>
+  <script src="ortak.js"></script>
+  <script src="duvar.js"></script>
+  <script src="figur.js"></script>
+  <script src="mekan.js"></script>
+  <script src="atolye.js"></script>
+</body>
+</html>

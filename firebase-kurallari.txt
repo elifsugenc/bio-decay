@@ -1,0 +1,33 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Bio-Decay ortak duvarı: herkes okur, herkes ekler, kimse değiştiremez ve silemez
+    match /bio-decay/{id} {
+      function tam(v, a, b) { return v is int && v >= a && v <= b; }
+      function sayi(v, a, b) { return v is number && v >= a && v <= b; }
+      // kaydın adı: ne-hücre-gün-sıra. Gün bugün olmalı.
+      function ad(d, siralar) {
+        return id == d.t + '-' + string(d.h) + '-' + id.split('-')[2] + '-' + id.split('-')[3]
+          && id.split('-')[3] in siralar
+          && id.split('-')[2].size() == 5
+          && int(id.split('-')[2]) * 86400000 <= request.time.toMillis()
+          && request.time.toMillis() < (int(id.split('-')[2]) + 1) * 86400000;
+      }
+      function dokunma(d) {
+        return d.t == 'dokun' && d.keys().hasOnly(['t', 'h', 'x', 'y', 'z']) && ad(d, ['0', '1', '2', '3', '4'])
+          && sayi(d.x, -1, 1) && sayi(d.y, -1, 1);
+      }
+      function atma(d) { return d.t == 'at' && d.keys().hasOnly(['t', 'h', 'z']) && ad(d, ['0', '1', '2']); }
+      function asma(d) {
+        return d.t == 'as' && d.keys().hasOnly(['t', 'h', 'm', 'z', 'el', 'gl', 'ka', 'pi', 'th', 'b']) && ad(d, ['0', '1', '2'])
+          && tam(d.m, 0, 2) && (!('b' in d) || tam(d.b, 0, 5))
+          && (!('el' in d) || (d.el == 1 && tam(d.gl, 0, 2) && tam(d.pi, 0, 2) && sayi(d.ka, 1, 4) && sayi(d.th, 0, 10)));
+      }
+      allow read: if true;
+      allow create: if tam(request.resource.data.h, 0, 127) && request.resource.data.z == request.time
+        && (dokunma(request.resource.data) || atma(request.resource.data) || asma(request.resource.data));
+      allow update, delete: if false;
+    }
+  }
+}
