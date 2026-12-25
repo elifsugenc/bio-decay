@@ -43,7 +43,8 @@ const YAZI = {
     bos: 'Boş hücre', bosMetin: 'Ya da hazır bir parça as:',
     duvar: 'Bioplastik duvar. Ok tuşlarıyla gez, Enter ile aç.',
     not: [
-      ['Aynı ama aynı değil', 'İki parça aynı gün aynı tavadan çıkabilir, yine de iki ayrı şeye dönüşür. Birkaç santim ötede hava başkadır. Her dokunuş ve önünde duran herkesin nefesi de onu değiştirir. Altamira mağarası 2002’de kapatıldı, sebeplerinden biri <a href="https://doi.org/10.1038/s41598-024-60149-9" target="_blank" rel="noopener">ziyaretçilerin nefesiydi</a>.'],
+      ['AI kullanımı', 'Kodlamada, kısa yazılarda ve makaleleri ararken AI’dan yardım aldım. Fikir, proje, numuneler ve fotoğraflar benim.'],
+      ['Aynı ama aynı değil', 'İki parça aynı gün aynı tavadan çıkabilir, yine de iki ayrı şeye dönüşür. Birkaç santim ötede hava başkadır. Her dokunuş ve önünde duran herkesin nefesi de onu değiştirir. Altamira mağarası 2002’de kapatıldı, sebeplerinden biri <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11074292/" target="_blank" rel="noopener">ziyaretçilerin nefesiydi</a>.'],
       ['Yaptığım numunelerden', 'Üç malzemenin taze, kurumuş ve yaşlı hali kendi fotoğraflarım.'],
       ['Makalelerden', 'Çileğin kırmızısının nemde ne hızla gittiği, filmin nemde ne kadar su çekip zayıfladığı, küfün hangi nemde başladığı, toprakta ne hızla eridiği. Kaynaklar: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8774461/" target="_blank" rel="noopener">çilek</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9917559/" target="_blank" rel="noopener">film ve nem</a>, <a href="https://doi.org/10.1016/j.ibiod.2004.05.002" target="_blank" rel="noopener">küf</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9764577/" target="_blank" rel="noopener">toprak</a>.'],
       ['Gerçek hava', 'Nişantaşı seçiliyken günlük nem ve sıcaklık Open-Meteo arşivinden geliyor.'],
@@ -74,7 +75,8 @@ const YAZI = {
     bos: 'Empty cell', bosMetin: 'Or hang a ready-made piece:',
     duvar: 'Bioplastic wall. Move with the arrow keys, open with Enter.',
     not: [
-      ['Same, but not the same', 'Two pieces can come out of the same pan on the same day and still become two different things. A few centimetres away the air is different. Every touch changes a piece, and so does the breath of everyone who stands in front of it. Altamira cave was closed in 2002, partly because of <a href="https://doi.org/10.1038/s41598-024-60149-9" target="_blank" rel="noopener">its visitors’ breath</a>.'],
+      ['AI use', 'AI was used to help with the coding, the short texts and finding the papers. The idea, the project, the samples and the photos are mine.'],
+      ['Same, but not the same', 'Two pieces can come out of the same pan on the same day and still become two different things. A few centimetres away the air is different. Every touch changes a piece, and so does the breath of everyone who stands in front of it. Altamira cave was closed in 2002, partly because of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11074292/" target="_blank" rel="noopener">its visitors’ breath</a>.'],
       ['From the samples I made', 'The fresh, dried and old state of each material are my own photographs.'],
       ['From papers', 'How fast strawberry loses its red in humid air, how much water the film takes up and how it weakens, the humidity where mould starts, how fast it breaks down in soil. Sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8774461/" target="_blank" rel="noopener">strawberry</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9917559/" target="_blank" rel="noopener">film and humidity</a>, <a href="https://doi.org/10.1016/j.ibiod.2004.05.002" target="_blank" rel="noopener">mould</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9764577/" target="_blank" rel="noopener">soil</a>.'],
       ['Real weather', 'With Nişantaşı selected, daily humidity and temperature come from the Open-Meteo archive.'],

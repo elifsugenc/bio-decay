@@ -70,7 +70,7 @@ Bu dışarının havası, pasajın içinde ölçüm yapılmadı.
 ## 8. Varsaydıklarım
 - Bir parça %55 nemde 14-22 haftada, %85 nemde yarı sürede düşüyor.
 - Dokunulduğu her gün parça 1 gün fazla yaşlanıyor, kaç kere dokunulduğu fark etmiyor. Kuru havada film kırılgan olduğu için 4 gün.
-- Birinin geldiği (dokunduğu, astığı, attığı) gün bütün duvar ortalama 0,2 gün fazla yaşlanıyor, parçanın yerine göre 0 ile 0,4 arası. Sayı benim. Nefesin kapalı bir yerin havasını değiştirdiği ölçülmüş: Altamira'da ziyaretçiler CO2'yi, sıcaklığı ve su buharını artırmış, mağara 2002'de kısmen bu yüzden kapatılmış. [Kaynak](https://doi.org/10.1038/s41598-024-60149-9) (ilgili bölümlerini okudum). Biyoplastikte nefesin etkisini ölçen bir çalışma bulamadım.
+- Birinin geldiği (dokunduğu, astığı, attığı) gün bütün duvar ortalama 0,2 gün fazla yaşlanıyor, parçanın yerine göre 0 ile 0,4 arası. Sayı benim. Nefesin kapalı bir yerin havasını değiştirdiği ölçülmüş: Altamira'da ziyaretçiler CO2'yi, sıcaklığı ve su buharını artırmış, mağara 2002'de kısmen bu yüzden kapatılmış. [Kaynak](https://pmc.ncbi.nlm.nih.gov/articles/PMC11074292/) (ilgili bölümlerini okudum). Biyoplastikte nefesin etkisini ölçen bir çalışma bulamadım.
 - Aynı tarifli parçaların ömrünün 14-22 hafta arasında değişmesi yerin farkını temsil ediyor. Hangi yerde ne kadar değiştiğini ölçmedim. Santim ölçeğindeki farkı da kaynakla gösteremiyorum, bu benim düşüncem.
 - Küf lekesi, eşiğin üstünde 4 gün geçince görünüyor.
 - Her hafta 14 yeni parça asılıyor.
